@@ -14,5 +14,3 @@ A DIY voice intercom for two Android phones and the headsets you already own. St
 - [Test plan](tests/README.md) for the phone hotspot, locked-screen speech, and range
 
 Start with the [phone-only test](tests/README.md#1-confirm-audio-offline). Riding range and headset behavior are pending a hardware test.
-
-Project layout inspired by the [solder fume extractor](https://github.com/laksheta/solder-fume-extractor).
