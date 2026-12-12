@@ -1,1 +1,6 @@
 /firmware/IntercomAP/config.h
+
+/schematic/ltspice/*.db
+/schematic/ltspice/*.log
+/schematic/ltspice/*.net
+/schematic/ltspice/*.raw

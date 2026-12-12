@@ -2,9 +2,13 @@
 
 ## 1. Confirm audio offline
 
-- Turn mobile data off on both phones. Use the hotspot, the ESP32, or a stationary router with WAN unplugged. Start a TalkSpot room in full-duplex hands-free mode while the apps are visible.
-- **Solo test.** Wear B's earbud and speak into A's mic. Listen for your voice in the earbud. Swap roles, then repeat with the headset microphones. Use the same earbud and phone placement you'll use on the bike.
-- Lock and pocket both phones for at least five minutes. Speak after a quiet stretch and listen for clipped first words. With a second person, briefly overlap speech to check both directions remain audible.
+1. Install TalkSpot on both phones and pair each headset to its own phone. The app lists offline Wi-Fi, hands-free full duplex, wired and Bluetooth headsets, and locked-screen operation. [TalkSpot on Google Play](https://play.google.com/store/apps/details?id=in.madlogic.talkspot)
+2. Turn off mobile data on both phones. Start a 2.4 GHz hotspot on A and join it from B. Choose to stay connected if Android reports no internet. If the hotspot refuses to start with data off, try TalkSpot's Wi-Fi Direct mode for the direct-phone test.
+3. Host a TalkSpot room on A, join it from B, and select hands-free voice and full duplex. If discovery fails on a shared Wi-Fi network, enter the room-host phone's local IP.
+4. For a solo check, wear B's earbud and speak into A's mic. Listen for your voice in the earbud. Swap roles, then repeat with the headset microphones.
+5. Lock and pocket both phones for at least five minutes. Speak after a quiet stretch and listen for clipped first words. With a second person, briefly overlap speech to check that both directions stay audible.
+
+If TalkSpot fails the close-range headset or locked-screen test, try Infinite Buffer's Intercom for Android before buying hardware. A custom app is a fallback if the available apps fail with your phones. [Intercom for Android on Google Play](https://play.google.com/store/apps/details?id=com.androidintercom)
 
 ## 2. Compare distance and recovery
 

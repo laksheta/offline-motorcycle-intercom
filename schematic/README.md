@@ -1,5 +1,7 @@
 # Connections and placement
 
+[Visual overview](../visuals/README.md) · [LTspice USB power model](ltspice/README.md)
+
 ## One ESP32 on one bike
 
 ```mermaid

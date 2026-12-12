@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 592" width="1160" height="592" role="img" aria-labelledby="title description">
+  <title id="title">Offline motorcycle intercom</title>
+  <desc id="description">Rider A and Rider B each use an Android phone and headset. Both phones join the 2.4 GHz network from a single ESP32 on Bike A. A Micro-USB cable connects a 5 volt USB power bank to the ESP32, and a small Wi-Fi antenna clips onto the board.</desc>
+  <defs>
+    <linearGradient id="case" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#183c3e"/>
+      <stop offset="1" stop-color="#10262e"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e8faf4"/>
+      <stop offset="1" stop-color="#caece1"/>
+    </linearGradient>
+    <pattern id="holes" width="10" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="4" r="2.3" fill="#dbb673"/>
+    </pattern>
+    <g id="phone">
+      <rect width="86" height="154" x="4" y="5" rx="17" fill="#d2e0db"/>
+      <rect width="86" height="154" rx="17" fill="#14343a"/>
+      <rect x="5" y="6" width="76" height="142" rx="13" fill="url(#screen)"/>
+      <rect x="30" y="11" width="26" height="5" rx="2.5" fill="#14343a"/>
+      <rect x="27" y="138" width="32" height="3" rx="1.5" fill="#397067"/>
+      <circle cx="43" cy="74" r="24" fill="#1d756a"/>
+      <path d="M29 74h5l4-8 6 17 5-12 3 3h5" fill="none" stroke="#e8faf4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="earpiece">
+      <path d="M3 7c3-7 17-7 23 1 4 6 1 13-5 16v16a7 7 0 0 1-14 0V21C2 18 0 12 3 7z" fill="#f6faf8" stroke="#1b4c50" stroke-width="2"/>
+      <path d="M5 10h8m2 32h3" fill="none" stroke="#3c827b" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="wifi" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+      <path d="M0 7c9-8 24-8 33 0M5 13c6-5 17-5 23 0m-17 6c3-3 8-3 11 0"/>
+      <circle cx="16.5" cy="24" r="1.4" fill="currentColor" stroke="none"/>
+    </g>
+  </defs>
+
+  <rect width="1160" height="592" fill="#f5f8f6"/>
+  <path d="M44 122h1072" stroke="#d6e4dd"/>
+  <text x="44" y="67" fill="#102f35" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700">Offline motorcycle intercom</text>
+  <text x="45" y="98" fill="#3b615f" font-family="Segoe UI, Arial, sans-serif" font-size="18">One bike carries the Wi-Fi access point</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="44" y="150" width="258" height="358" rx="20" fill="white" stroke="#c9ded6"/>
+    <rect x="358" y="150" width="444" height="358" rx="20" fill="url(#case)"/>
+    <rect x="858" y="150" width="258" height="358" rx="20" fill="white" stroke="#c9ded6"/>
+
+    <text x="68" y="188" fill="#102f35" font-size="22" font-weight="700">Rider A</text>
+    <text x="68" y="212" fill="#3b615f" font-size="15">TalkSpot room host</text>
+    <text x="882" y="188" fill="#102f35" font-size="22" font-weight="700">Rider B or passenger</text>
+    <text x="882" y="212" fill="#3b615f" font-size="15">Joins the same room</text>
+
+    <use href="#phone" x="82" y="252"/>
+    <use href="#earpiece" x="202" y="300"/>
+    <use href="#earpiece" x="231" y="324"/>
+    <path d="M175 329h18" stroke="#69a89a" stroke-width="2" stroke-dasharray="3 4"/>
+    <use href="#phone" x="896" y="252"/>
+    <use href="#earpiece" x="1016" y="300"/>
+    <use href="#earpiece" x="1045" y="324"/>
+    <path d="M989 329h18" stroke="#69a89a" stroke-width="2" stroke-dasharray="3 4"/>
+
+    <text x="68" y="459" fill="#102f35" font-size="16" font-weight="600">Android phone + headset</text>
+    <text x="68" y="481" fill="#3b615f" font-size="14">Wired or Bluetooth audio</text>
+    <text x="882" y="459" fill="#102f35" font-size="16" font-weight="600">Android phone + headset</text>
+    <text x="882" y="481" fill="#3b615f" font-size="14">Wired or Bluetooth audio</text>
+
+    <path d="M302 322h56m444 0h56" stroke="#399c88" stroke-width="2.5" stroke-dasharray="5 5"/>
+    <circle cx="302" cy="322" r="4" fill="#399c88"/>
+    <circle cx="358" cy="322" r="4" fill="#399c88"/>
+    <circle cx="802" cy="322" r="4" fill="#399c88"/>
+    <circle cx="858" cy="322" r="4" fill="#399c88"/>
+    <use href="#wifi" x="313" y="285" color="#1d756a"/>
+    <use href="#wifi" x="813" y="285" color="#1d756a"/>
+
+    <text x="387" y="188" fill="#f2fbf8" font-size="22" font-weight="700">Portable access point on Bike A</text>
+    <text x="387" y="212" fill="#a8ddd0" font-size="15">Shared 2.4 GHz Wi-Fi</text>
+    <rect x="386" y="246" width="388" height="191" rx="18" fill="#153638" stroke="#54847b" stroke-width="1.5"/>
+
+    <rect x="410" y="291" width="105" height="98" rx="13" fill="#9bb4ab"/>
+    <rect x="407" y="286" width="105" height="98" rx="13" fill="#e1eee6"/>
+    <path d="M419 302h80" stroke="#b5d0c5" stroke-width="1.5"/>
+    <path d="M430 315h7m6 0h7m6 0h7" stroke="#418579" stroke-width="3" stroke-linecap="round"/>
+    <rect x="505" y="335" width="9" height="16" rx="2" fill="#163d3d"/>
+    <text x="459" y="355" text-anchor="middle" fill="#153a39" font-size="18" font-weight="700">5 V</text>
+
+    <path d="M514 343h52" fill="none" stroke="#e5b965" stroke-width="4" stroke-linecap="round"/>
+    <text x="541" y="325" text-anchor="middle" fill="#f4d59b" font-size="12">USB</text>
+
+    <rect x="570" y="290" width="122" height="93" rx="7" fill="#287663" stroke="#5da992" stroke-width="1.5"/>
+    <rect x="562" y="335" width="18" height="16" rx="2" fill="#d4e8df" stroke="#103d3b" stroke-width="1.5"/>
+    <rect x="578" y="296" width="104" height="8" fill="url(#holes)"/>
+    <rect x="578" y="368" width="104" height="8" fill="url(#holes)"/>
+    <rect x="617" y="310" width="59" height="51" rx="4" fill="#d1e6dd"/>
+    <rect x="587" y="324" width="20" height="19" rx="3" fill="#173b40"/>
+    <path d="M592 327v-7m5 7v-7m5 7v-7m-10 25v7m5-7v7m5-7v7" stroke="#a6c8b6" stroke-width="1"/>
+    <text x="646" y="334" fill="#214c4b" font-size="12" font-weight="700" text-anchor="middle">ESP32</text>
+    <text x="646" y="349" fill="#476962" font-size="10" text-anchor="middle">WROOM-32U</text>
+    <path d="M679 337h26q13 0 13-13v-11" fill="none" stroke="#e5b965" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="680" cy="337" r="4" fill="#e5b965"/>
+    <rect x="706" y="277" width="24" height="42" rx="6" fill="#f0d6a0"/>
+    <path d="M713 286h10v5h-10v5h10v5h-10v5h10" fill="none" stroke="#a36b32" stroke-width="1.5"/>
+
+    <text x="459" y="411" text-anchor="middle" fill="#d9f0e8" font-size="13">USB power bank</text>
+    <text x="630" y="411" text-anchor="middle" fill="#d9f0e8" font-size="13">DevKitC</text>
+    <text x="730" y="411" text-anchor="middle" fill="#d9f0e8" font-size="13">Antenna</text>
+    <text x="387" y="467" fill="#f2fbf8" font-size="15" font-weight="600">Small plastic enclosure</text>
+    <text x="387" y="489" fill="#a8ddd0" font-size="14">Micro-USB power and clip-on U.FL antenna</text>
+
+    <path d="M44 536h1072" stroke="#d6e4dd"/>
+    <text x="44" y="565" fill="#3b615f" font-size="15">For the phone-only test, Rider A supplies the hotspot from their Android phone.</text>
+  </g>
+</svg>
