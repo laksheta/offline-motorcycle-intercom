@@ -2,6 +2,8 @@
 
 The sketch starts a password-protected 2.4 GHz Wi-Fi network for the two phones. [Espressif SoftAP API](https://docs.espressif.com/projects/arduino-esp32/en/latest/libraries/wifi.html)
 
+The sketch compiled for ESP32 Dev Module. With mobile data off, verify that the two phones can pass voice in both directions through the same ESP32 at close range. After that, compare clear speech and recovery against the phone hotspot on the same route. Any improvement in usable range still needs a hardware test. [Test plan](../tests/README.md)
+
 ## Prepare and upload
 
 1. Install Arduino IDE and the **esp32 by Espressif Systems** board package. [Board package setup](https://docs.espressif.com/projects/arduino-esp32/en/latest/installing.html)

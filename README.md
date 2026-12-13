@@ -1,6 +1,6 @@
 # Offline Motorcycle Intercom
 
-A DIY voice intercom for two Android phones and the headsets you already own. Start with a phone hotspot for **Rp0**. A portable ESP32 and clip-on antenna cost about **Rp87.000 before ongkir** if you reuse a USB power bank and cable.
+A DIY voice intercom for two Android phones and the headsets you already own. Start with a phone hotspot for **Rp0**. If the phone hotspot falls short, the ESP32 and clip-on antenna are an optional **Rp87.000 experiment before ongkir**, reusing a USB power bank and cable.
 
 [![Both riders use their own phone and headset on the Wi-Fi network from a USB-powered ESP32.](visuals/overview.svg)](visuals/README.md)
 
